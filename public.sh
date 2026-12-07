@@ -1,52 +1,40 @@
 
 #!/bin/bash
+set -e
 
+pr="web-production"
 
-pr="web-production" 
-
-read -rp "Hati hati saat di jalakan akan membersihkan branch, pastikan sudah di commit? (y/n): " confirm
-case "$confirm" in
-  [Yy]* ) echo "Proceeding...";;
-  [Nn]* ) echo "Aborting."; exit;;
-  * ) echo "Invalid response";;
+read -rp "Hati-hati! Ini akan menimpa branch $pr di GitHub. Pastikan kode sudah di-commit dan di simpan ke Github Dahulu. Lanjut? (y/n): " confirm
+case $confirm in
+  [Yy]* ) echo "Memulai proses deploy..." ;;
+  * ) echo "Dibatalkan."; exit 1 ;;
 esac
 
-set -e  # berhenti jika ada error
+echo "Building project..."
+pnpm run build
 
-echo "Build project"
-npm run build
-
-echo " Checkout orphan branch production"
-git checkout --orphan "$pr"
-
-echo "Hapus semua file lama (tanpa menyentuh .git)"
-git rm -rf . >/dev/null 2>&1
-
-# Pastikan dist ada
 if [ ! -d "dist" ]; then
-    echo "Folder dist/ tidak ditemukan!"
-    exit 1
+  echo "Error: Folder dist/ tidak ditemukan!"
+  exit 1
 fi
 
-echo " Copy isi dist ke root"
-cp -r dist/* .
+git branch -D "$pr" 2>/dev/null || true
 
-echo "Hapus folder dist"
-rm -rf dist
+echo "Membuat orphan branch $pr..."
+git checkout --orphan "$pr"
 
-echo "Buat .gitignore supaya node_modules tidak ikut"
-echo "node_modules/" > .gitignore
-echo ".env" >> .gitignore
-echo "README.md" >> .gitignore  
+git rm -rf --cached . >/dev/null 2>&1
 
-echo " Add semua file ke git"
+mv dist /tmp/dist_build_temp
+find . -maxdepth 1 ! -name '.git' ! -name '.' -exec rm -rf {} +
+cp -r /tmp/dist_build_temp/. .
+rm -rf /tmp/dist_build_temp
+
+echo "Commit dan push ke GitHub..."
 git add .
-
-echo "Commit perubahan"
-git commit -m "Deploy production build (clean, no node_modules)"
-
-echo "Push ke production"
+git commit -m "Deploy production build"
 git push origin "$pr" --force
 
-echo "Kembali ke main branch"
-git switch drLang-web  # lebih modern dan aman daripada checkout
+echo "Kembali ke branch main..."
+git switch -f main
+dern dan aman daripada checkout

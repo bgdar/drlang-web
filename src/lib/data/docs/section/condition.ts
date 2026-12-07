@@ -8,7 +8,7 @@ export const ConditionDocsData: ConditionDokumentasiType = {
     icon: CircleCheck,
     desc: "Mengontrol alur eksekusi program berdasarkan evaluasi kondisi boolean menggunakan blok indentasi setelah tanda titik dua (:).",
     code: `call std.drout
-int nilai = false
+bool nilai = false
 
 if nilai :
     drout.log("di execusi")`,

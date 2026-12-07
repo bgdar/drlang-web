@@ -1,16 +1,16 @@
 <script lang="ts">
   import DaftarPages from "../lib/components/daftarPages.svelte";
-  import DaftarStdSection from "../lib/components/stdMethod/daftarStdSection.svelte";
+  import DaftarStdSection from "../lib/components/stdModule/daftarStdSection.svelte";
   import TerminalCode from "../lib/components/terminalCode.svelte";
   import { pageStdMethodData } from "../lib/data/pageDocs";
-  import { ConversiDocsData } from "../lib/data/stdMethod/section/conversi";
-  import { DrinStdData } from "../lib/data/stdMethod/section/drin";
-  import { DroutStdData } from "../lib/data/stdMethod/section/drout";
+  import { ConversiDocsData } from "../lib/data/stdModule/section/conversi";
+  import { DrinStdData } from "../lib/data/stdModule/section/drin";
+  import { DroutStdData } from "../lib/data/stdModule/section/drout";
   import type {
     AllTypeStdSelected,
     PartialStdSelected,
     TipeStdSectionSelected,
-  } from "../lib/type/stdMethod/section";
+  } from "../lib/type/stdModule/section";
 
   let searchQuery = $state("");
   // Reactive statement: memfilter daftar halaman berdasarkan input pencarian

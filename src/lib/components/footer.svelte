@@ -1,9 +1,9 @@
-<footer class="relative bg-main text-[var(--color-white-light-400)] pt-20">
+<footer class="relative bg-main text-white-light-400 pt-20">
   <div
     class="absolute top-0 left-0 w-full overflow-hidden leading-[0] transform -translate-y-[99%]"
   >
     <svg
-      class="relative block w-full h-[80px]"
+      class="relative block w-full h-20"
       data-name="Layer 1"
       xmlns="http://w3.org"
       viewBox="0 0 1200 120"
@@ -32,9 +32,9 @@
     >
       <div class="space-y-3">
         <div class="flex items-center gap-2">
-          <span class="font-bold tracking-wider text-[var(--white-light-500)]"
-            >Dr Lang</span
-          >
+          <span class="font-bold tracking-wider text-[var(--white-light-500)]">
+            Dr Lang
+          </span>
         </div>
         <p class="text-xs text-[var(--color-gray-200)]">
           Membantu developer membangun perangkat lunak yang andal dan efisien.
@@ -46,19 +46,19 @@
         </h4>
         <ul class="space-y-2 text-xs text-[var(--color-gray-200)]">
           <li>
-            <a href="#book" class="hover:text-orange-400 transition-colors"
-              >The Rust Book</a
-            >
+            <a href="#book" class="hover:text-orange-400 transition-colors">
+              The Rust Book
+            </a>
           </li>
           <li>
-            <a href="#stdlib" class="hover:text-orange-400 transition-colors"
-              >Standard Library</a
-            >
+            <a href="#stdlib" class="hover:text-orange-400 transition-colors">
+              Standard Library
+            </a>
           </li>
           <li>
-            <a href="#edition" class="hover:text-orange-400 transition-colors"
-              >Edition Guide</a
-            >
+            <a href="#edition" class="hover:text-orange-400 transition-colors">
+              Edition Guide
+            </a>
           </li>
         </ul>
       </div>
@@ -68,19 +68,19 @@
         </h4>
         <ul class="space-y-2 text-xs text-[var(--color-gray-200)]">
           <li>
-            <a href="#forum" class="hover:text-orange-400 transition-colors"
-              >Users Forum</a
-            >
+            <a href="#forum" class="hover:text-orange-400 transition-colors">
+              Users Forum
+            </a>
           </li>
           <li>
-            <a href="#discord" class="hover:text-orange-400 transition-colors"
-              >Discord Server</a
-            >
+            <a href="#discord" class="hover:text-orange-400 transition-colors">
+              Discord Server
+            </a>
           </li>
           <li>
-            <a href="#reddit" class="hover:text-orange-400 transition-colors"
-              >Subreddit</a
-            >
+            <a href="#reddit" class="hover:text-orange-400 transition-colors">
+              Subreddit
+            </a>
           </li>
         </ul>
       </div>
@@ -90,14 +90,14 @@
         </h4>
         <ul class="space-y-2 text-xs text-[var(--color-gray-200)]">
           <li>
-            <a href="#code" class="hover:text-orange-400 transition-colors"
-              >Code of Conduct</a
-            >
+            <a href="#code" class="hover:text-orange-400 transition-colors">
+              Code of Conduct
+            </a>
           </li>
           <li>
-            <a href="#license" class="hover:text-orange-400 transition-colors"
-              >Licenses</a
-            >
+            <a href="#license" class="hover:text-orange-400 transition-colors">
+              Licenses
+            </a>
           </li>
         </ul>
       </div>

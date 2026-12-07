@@ -21,20 +21,22 @@ drout.log(tahun)
     icon: Type,
     desc: "Tipe data untuk deretan karakter teks UTF-8. Bersifat immutable secara default dan efisien dalam pengelolaan alokasi memori string literal.",
     code: `
-let nama: str = "Dr Lang";
-let salam: str = "Halo Dunia!";
+call std.drout
 
-print(salam, " Selamat datang di ", nama);`,
+str nama = "Dr Lang"
+str salam = "Halo Dunia!"
+
+drout.log(salam + " Selamat datang di " + nama)`,
   },
   float: {
     title: "Floating-Point (float)",
     icon: DecimalsArrowRight,
     desc: "Tipe data untuk bilangan desimal atau pecahan. Menggunakan presisi standar f64 untuk perhitungan matematis dengan tingkat akurasi tinggi.",
     code: `
-let ipk: float = 3.92;
-let versi: float = 1.0;
+float ipk = 3.92
+float versi = 1.0
 
 let hasil: float = ipk * versi;
-print("Hasil kalkulasi: ", hasil);`,
+drout.log( hasil)`,
   },
 };

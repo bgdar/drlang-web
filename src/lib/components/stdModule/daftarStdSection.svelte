@@ -1,10 +1,9 @@
 <script lang="ts">
+  import { extractSectionNav } from "../../helper";
   import type {
     AllTypeStdSelected,
     PartialStdSelected,
-  } from "../../type/stdMethod/section";
-
-  import { extractSectionNav } from "../../helper";
+  } from "../../type/stdModule/section";
 
   interface Props {
     data: PartialStdSelected;
@@ -42,7 +41,9 @@
     </p>
   {:else}
     <nav>
-      <ul class="space-y-2.5">
+      <ul
+        class="space-y-2.5 overflow-hidden gap-3.5 lg:gap-0 flex flex-row flex-wrap justify-center lg:justify-start lg:flex-co"
+      >
         {#each sections as item (item.key)}
           {@const isActive = activeKey === item.key}
           {@const Icon = item.icon}
@@ -52,7 +53,7 @@
               onclick={() => handleSelectedSubSection(item.key)}
               class="w-full text-left group flex items-center gap-2.5 rounded-none border-2 px-3 py-2 text-xs transition-all duration-100 cursor-pointer
               {isActive
-                ? 'border-white-light-1 bg-main-3 font-bold text-white-light-3 translate-x-[2px] translate-y-[2px]'
+                ? 'border-white-light-1 bg-main-3 font-bold text-white-light-3 translate-x-2 translate-y-2'
                 : 'border-main-3 bg-main text-gray-4 pixel-btn hover:border-gray-3 hover:bg-main-2 hover:text-white-light-2'}"
             >
               <!-- <span -->
@@ -62,17 +63,34 @@
               <!--     : 'bg-gray-1 group-hover:bg-gray-4'}" -->
               <!-- ></span> -->
 
-              {#if Icon}
-                <Icon
-                  size={15}
-                  strokeWidth={2.25}
-                  class="shrink-0 transition-colors {isActive
-                    ? 'text-white-light-3'
-                    : 'text-gray-3 group-hover:text-white-light-2'}"
-                />
-              {/if}
+              <div class="flex items-center gap-2.5 truncate">
+                {#if Icon}
+                  <Icon
+                    size={15}
+                    strokeWidth={2.25}
+                    class="shrink-0 transition-colors {isActive
+                      ? 'text-white-light-3'
+                      : 'text-gray-3 group-hover:text-white-light-2'}"
+                  />
+                {:else}
+                  <span
+                    class="h-2 w-2 shrink-0
+                    {isActive
+                      ? 'bg-white-light-3'
+                      : 'bg-gray-1 group-hover:bg-gray-3'}"
+                  ></span>
+                {/if}
 
-              <span class="truncate">{item.title}</span>
+                <span class="truncate hidden lg:block">{item.title}</span>
+              </div>
+
+              {#if isActive}
+                <span
+                  class="text-[10px] font-pixel-title text-white-light-2 shrink-0"
+                >
+                  ◀
+                </span>
+              {/if}
             </button>
           </li>
         {/each}

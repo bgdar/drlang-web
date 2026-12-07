@@ -4,19 +4,11 @@
   Dr Lang 
   </h1>
 </div>
-
-<div align="center">
- <a href="https://typescriptlang.org" target="_blank">
-    <img src="https://shields.io" alt="TypeScript"/>
-  </a>
-
-  <a href="https://svelte.dev" target="_blank">
-    <img src="https://shields.io" alt="Svelte"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://shields.io" alt="Tailwind CSS"/>
-  </a>
-</div>
+<p align="center">
+<a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=pnpm,ts,html,svelte,tailwind&perline=5" />
+  </a><br>
+</p>
 
 <br>
 

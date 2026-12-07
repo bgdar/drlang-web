@@ -69,7 +69,7 @@ drout.log("hellow word")`;
           onclick={() => handleChangePage(pagesName.Docs)}
           class="font-pixel-title px-6 py-4 text-xs uppercase text-main bg-white-light-2 hover:bg-white-light-1 border-2 border-main pixel-btn transition-none cursor-pointer"
         >
-          &gt; Get Started
+          &gt; {$langState.t(LANG_KEYS.INDEX.STARTED)}
         </button>
       </div>
     </div>

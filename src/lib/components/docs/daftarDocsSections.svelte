@@ -40,7 +40,9 @@
     </div>
   {:else}
     <nav>
-      <ul class="space-y-2.5">
+      <ul
+        class="overflow-hidden space-y-2.5 gap-3.5 lg:gap-0 flex flex-row lg:flex-col flex-wrap justify-center lg:justify-start"
+      >
         {#each sections as item (item.key)}
           {@const isActive = activeKey === item.key}
           {@const Icon = item.icon}
@@ -71,7 +73,7 @@
                       : 'bg-gray-1 group-hover:bg-gray-3'}"
                   ></span>
                 {/if}
-                <span class="truncate">{item.title}</span>
+                <span class="truncate hidden lg:block">{item.title}</span>
               </div>
 
               {#if isActive}

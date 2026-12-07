@@ -1,16 +1,16 @@
 <script lang="ts">
   import Index from "./pages/index.svelte";
 
-  import Default from "./pages/default.svelte";
   import Docs from "./pages/docs.svelte";
   import { pagesName, type pageLink } from "./lib/type/pagesLink";
   import Header from "./lib/components/header.svelte";
   import Install from "./pages/install.svelte";
   import Blog from "./pages/blog.svelte";
-  import StdMethod from "./pages/stdMethod.svelte";
   import { pagesLinks } from "./lib/data/header";
   import { onMount } from "svelte";
   import Loading from "./pages/loading.svelte";
+  import StdModule from "./pages/stdModule.svelte";
+  import BuitinMethod from "./pages/buitinMethod.svelte";
 
   let currPage = $state<pageLink>({ name: pagesName.Index });
   let isLoading = $state(true);
@@ -57,12 +57,14 @@
   {:else if currPage.name == pagesName.Docs}
     <Docs />
   {:else if currPage.name == pagesName.StdMethod}
-    <StdMethod />
+    <StdModule />
   {:else if currPage.name == pagesName.Install}
     <Install />
     <!-- ini masih lama  -->
     <!-- {:else if currPage.name == pagesName.Tools} -->
     <!--   <Tools /> -->
+  {:else if currPage.name == pagesName.BuilindMethod}
+    <BuitinMethod />
   {:else if currPage.name == pagesName.Blog}
     <Blog />
   {/if}

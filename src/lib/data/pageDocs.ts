@@ -1,6 +1,7 @@
+import type { TipeBuildintSectionSelected } from "../type/buitinMethod/section";
 import type { TipeDocsSectionSelected } from "../type/docs/section";
 import type { pageLink } from "../type/pagesLink";
-import type { TipeStdSectionSelected } from "../type/stdMethod/section";
+import type { TipeStdSectionSelected } from "../type/stdModule/section";
 
 // Docs
 export const pageDocsData: (pageLink & {
@@ -22,5 +23,13 @@ export const pageStdMethodData: (pageLink & {
   { name: "drin", tipeSection: "drin" },
   { name: "mem", tipeSection: "mem" },
   { name: "conv", tipeSection: "conversi" },
-  { name: "mem", tipeSection: "utility" },
+];
+
+// Builtin Method
+export const pageBuiltinData: (pageLink & {
+  tipeSection: TipeBuildintSectionSelected;
+})[] = [
+  /// untuk sementara tipeSection "" dulu , ya karena menag tidka di pakai
+  { name: "concat", tipeSection: "Concat" },
+  { name: "mem", tipeSection: "Malloc" },
 ];

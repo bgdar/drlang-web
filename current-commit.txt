@@ -1,11 +1,8 @@
-commit #2 migrasikan global method -> standar method  , update desian
-- delete & update : tidka ada lagi global method , melainkan migrasi ke standar method kategory semua
-- add : menambhakan template untuk buitin method ( yakni kategory method lain yang berbeda nya method ini di tambahkan langsung oleh kompilator)
-- update : memisahkan controll flow menjadi kategory sendiri 
-- add : menambah handle Looading ( pada 1 halaman karena system komponent )
-- add : di codeItem sudah bsia menampung icon 
-- add : update setiap jenis section dengan tema retro pixe
-
-
-
-
+commit #3 update method -> module and add some data 
+- add  : icon di readme 
+-add: add data untuk operator Bitwise 
+- update : sekarang standar method di update menjadi standar module , karena sudha include dengan var
+- fix : memperbaiki Gramma ( penulisan ) yang tetap untuk drlang 
+- add : menambha type kolection objeck
+- update : update daftar section untk di navbar sebelah kiri 
+- add : menambha  halaman builin method ( tahap 1 )

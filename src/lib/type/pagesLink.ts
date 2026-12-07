@@ -10,7 +10,7 @@ export type PropsGlobal = {
 export const pagesName = {
   Index: "index",
   Docs: "docs",
-  StdMethod: "std method",
+  StdMethod: "std module",
   BuilindMethod: "builind method",
   Install: "install",
   Tools: "tools",

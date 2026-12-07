@@ -34,20 +34,22 @@
     />
   </div>
 
-  <div class="flex flex-col gap-2">
+  <div class="flex flex-col gap-2 relative">
     <h3
       class="font-pixel-title text-[10px] text-main-2 uppercase tracking-wider mb-1"
     >
       Daftar Halaman
     </h3>
 
-    <div class="flex flex-col gap-2">
+    <div
+      class="flex flex-row justify-between flex-wrap lg:justify-center lg:flex-col gap-2"
+    >
       {#each filteredDocs as doc (doc.tipeSection)}
         {@const isActive = activePage === String(doc.tipeSection)}
         <button
           type="button"
           onclick={() => handleSelectedSection(doc.tipeSection)}
-          class="w-full text-left px-3 py-2.5 text-xs rounded-none border-2 transition-none cursor-pointer flex items-center gap-2.5 capitalize
+          class="  lg:w-full text-left px-3 py-2.5 text-xs rounded-none border-2 transition-none cursor-pointer flex items-center gap-2.5 capitalize
           {isActive
             ? 'bg-main border-main-3 text-white-light-3 font-bold shadow-[3px_3px_0_0_var(--color-main-3)]'
             : 'bg-white-light-1 border-gray-3 text-main-2 hover:bg-main-2 hover:border-main-3 hover:text-white-light-2'}"
@@ -63,7 +65,7 @@
               <Hash class="w-3.5 h-3.5" strokeWidth={2} />
             {/if}
           </span>
-          <span class="truncate">{doc.name.replace(/-/g, " ")}</span>
+          <span class=" truncate">{doc.name.replace(/-/g, " ")}</span>
         </button>
       {/each}
 

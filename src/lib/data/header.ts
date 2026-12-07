@@ -4,7 +4,6 @@ import {
   FolderGit2,
   UserCheck,
   type Component,
-  type GitBranchPlus,
 } from "@lucide/svelte";
 import { pagesName, type pageLink } from "../type/pagesLink";
 
@@ -13,7 +12,7 @@ import { pagesName, type pageLink } from "../type/pagesLink";
  */
 export const pagesLinks: pageLink[] = [
   { name: pagesName.Index },
-  { name: pagesName.Tools },
+  // { name: pagesName.Tools }, // masih lama ini , semantara di matikan dahulu
   { name: pagesName.Install },
   { name: pagesName.Docs },
   { name: pagesName.StdMethod },

@@ -12,6 +12,7 @@ export const translations = {
     index: {
       heroDescription:
         'A programming language focused on high performance and ease of use.',
+        started : "Mulai"
     },
       install: {
       installSubtitle:
@@ -31,6 +32,7 @@ export const translations = {
  index : {
         heroDescription:
         'Bahasa pemrograman yang berfokus pada performa tinggi dan kemudahan dalam penggunaan.',
+        started : "Mulai",
     },
     install: {
       installSubtitle:
@@ -66,6 +68,7 @@ export const LANG_KEYS = {
   },
   INDEX : {
     HERO_DESCRIPTION: 'index.heroDescription',
+    STARTED: 'index.started',
   },
   INSTALL: {
     INSTALL_SUBTITLE: 'install.installSubtitle'

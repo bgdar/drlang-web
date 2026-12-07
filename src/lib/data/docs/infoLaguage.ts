@@ -1,6 +1,5 @@
-
-//  
-//  rencana akan di loop terpisah di atas section 
+//
+//  rencana akan di loop terpisah di atas section
 //
 
 export const InfoLaguage: InfoLanguageDokumentasiType = {
@@ -12,7 +11,6 @@ export const InfoLaguage: InfoLanguageDokumentasiType = {
     # file ini akan menajdi entrypoint 
     # jika ada folder atau file lain , akan di include ke sini
     drlang main.dr
-    `
-
-  }
-}
+    `,
+  },
+};

@@ -4,6 +4,7 @@ import {
   ArrowLeftRight,
   Binary,
   Calculator,
+  Cpu,
   Equal,
   Sparkles,
 } from "@lucide/svelte";
@@ -63,6 +64,23 @@ bool kebalikan = not status // Membalikkan menjadi false
 
 drout.log(negatif)
 drout.log(kebalikan)`,
+  },
+bitwise: {
+    title: "Operator Bitwise",
+    icon: Cpu,  
+    desc: "Digunakan untuk memanipulasi data secara langsung pada level bit (biner) untuk tipe bilangan bulat (int), meliputi AND (&), OR (|), XOR (^), NOT (~), serta pergeseran bit (<<, >>, >>>).",
+    code: `call std.drout
+
+int a = 5 // Biner: 0101
+int b = 3 // Biner: 0011
+
+drout.log(a & b)   // AND: 1 (0001)
+drout.log(a | b)   // OR: 7 (0111)
+drout.log(a ^ b)   // XOR: 6 (0110)
+drout.log(~a)      // NOT: -6
+drout.log(a << 1)  // Shift Left: 10 (1010)
+drout.log(a >> 1)  // Shift Right: 2 (0010)
+drout.log(-5 >>> 1) // Unsigned Shift Right`,
   },
   advancedAssignment: {
     title: "Assignment Lanjutan & Indexing",

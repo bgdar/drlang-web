@@ -12,7 +12,7 @@ export type VariableTipeDokumentasiType = Record<
 
 // -------- Operator ---------
 export type TipeOperatorKey =
-  "aritmatika" | "assignment" | "logika" | "unary" | "advancedAssignment";
+  "aritmatika" | "assignment" | "logika" | "unary" |"bitwise"  | "advancedAssignment";
 
 export type OperatorDokumentasiType = Record<
   TipeOperatorKey,
@@ -20,7 +20,7 @@ export type OperatorDokumentasiType = Record<
 >;
 
 // -------- kolektif ---------
-export type TipeKolektifKey = "array" | "vector" | "list";
+export type TipeKolektifKey = "array" | "vector" | "list" | "object";
 export type KolektifDokumentasiType = Record<
   TipeKolektifKey,
   DokumentasiCodeItem

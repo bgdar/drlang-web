@@ -1,5 +1,5 @@
-import type { ConversiDokumentasiType } from "../../../type/stdMethod/section";
 import { DecimalsArrowRight, Hash, ToggleRight, Type } from "@lucide/svelte";
+import type { ConversiDokumentasiType } from "../../../type/stdModule/section";
 
 export const ConversiDocsData: ConversiDokumentasiType = {
   int: {
@@ -32,7 +32,7 @@ drout.log(hasilChain)
 call std.drout
 call std.conv
 
-string teksDesimal = "3.14";
+str teksDesimal = "3.14";
 float pi = conv.float(teksDesimal);
 
 int nilai = 10;
@@ -55,11 +55,11 @@ call std.drout
 call std.conv
 
 int tahun = 2026;
-string teksTahun = conv.str(tahun);
+str teksTahun = conv.str(tahun);
 
 // Mendukung method chaining
 bool status = true;
-string teksStatus = status.to_str();
+str teksStatus = status.to_str();
 
 drout.log("Selamat datang di tahun " + teksTahun)
 drout.log("Status aktif: " + teksStatus)
