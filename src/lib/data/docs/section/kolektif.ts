@@ -48,11 +48,20 @@ angka.push_back(40);`,
     icon: Braces,
     desc: "Objek Adalah Type data Key value sama halnya seperti Dictionary ( Python ) / Objek ( javascript )",
     code: `// Inisialisasi Objek baru
-obj objData = int{
+obj objDataInt = int:
   1 : "nillai 1",
   2 : "nilai 2",
-};
+
+obj objDataStr = str :
+      "key1" : "value1",
+      "key2" : "value2", 
+
 // Mengakses by Key
-str value_1 = objData[1] `,
+str value_1 = objData[1] 
+
+// Mengubah Value 
+objDataStr["key1"] = "value change"
+`,
+
   },
 };

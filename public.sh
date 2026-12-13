@@ -30,11 +30,11 @@ find . -maxdepth 1 ! -name '.git' ! -name '.' -exec rm -rf {} +
 cp -r /tmp/dist_build_temp/. .
 rm -rf /tmp/dist_build_temp
 
+today=$(date "+%A, %d %B %Y")
 echo "Commit dan push ke GitHub..."
 git add .
-git commit -m "Deploy production build"
+git commit -m "Deploy production build $today"
 git push origin "$pr" --force
 
 echo "Kembali ke branch main..."
 git switch -f main
-dern dan aman daripada checkout

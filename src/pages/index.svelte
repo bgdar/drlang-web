@@ -1,7 +1,7 @@
 <script lang="ts">
   import { Terminal } from "@lucide/svelte";
   import Footer from "../lib/components/footer.svelte";
-  import { features } from "../lib/data";
+  import { features, languageStyle } from "../lib/data";
 
   import Favicon from "../../public/favicon.ico";
 
@@ -36,7 +36,6 @@ drout.log("hellow word")`;
   <div
     class="z-10 relative max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-y-16 md:gap-y-24 gap-x-12"
   >
-    <!-- BARIS 1 t -->
     <div class="order-2 md:order-1 text-center md:text-left">
       <div class="inline-block px-3 py-1 mb-4 bg-main border-2 border-gray-1">
         <span
@@ -138,31 +137,135 @@ drout.log("hellow word")</pre>
   </div>
 </section>
 
-<div class="font-pixel-body ticks bg-main-1 py-16 border-b-4 border-main-2">
-  <div class="max-w-5xl mx-auto px-6">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<section class="font-pixel-body ticks bg-main-1 py-20 border-b-4 border-main-2">
+  <div class="max-w-5xl mx-auto px-6 space-y-16">
+    <header
+      class="max-w-2xl mx-auto flex flex-col items-center text-center space-y-4"
+    >
+      <h2
+        class="font-pixel-title text-2xl sm:text-3xl md:text-4xl text-white-light-3 leading-snug tracking-wide"
+      >
+        Fitur
+        <span
+          class="bg-linear-to-r from-gray-2 to-gray-4 bg-clip-text text-transparent"
+        >
+          Utama
+        </span>
+      </h2>
+
+      <p class="font-pixel-body text-xs sm:text-sm text-gray-3 leading-relaxed">
+        Dirancang untuk performa tinggi, sintaks yang bersih, dan kontrol penuh
+        atas sistem dalam pengembangan perangkat lunak modern.
+      </p>
+    </header>
+
+    <!-- grid daftar fitur -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-stretch">
       {#each features as feature}
         {@const Icon = feature.icon}
         <div
-          class="p-6 bg-main rounded-none border-4 border-main-3 hover:border-white-light-1 pixel-box-light transition-none group"
+          class="flex flex-col items-center text-center h-full group transition-none"
         >
           <div
-            class="mb-4 w-12 h-12 flex items-center justify-center bg-main-1 border-2 border-gray-1 text-white-light-2 group-hover:bg-main-2 group-hover:text-white-light-1"
+            class="mb-5 text-white-light-2 group-hover:text-gray-4 group-hover:-translate-y-1 transition-none"
           >
-            <Icon class="w-6 h-6" strokeWidth={1.75} />
+            <Icon class="w-9 h-9" strokeWidth={1.5} />
           </div>
+
           <h3
-            class="font-pixel-title text-xs text-white-light-1 mb-3 leading-snug"
+            class="w-full min-h-[3.25rem] flex items-center justify-center font-pixel-title text-xs sm:text-sm text-white-light-1 mb-4 px-4 py-2.5 bg-main border-2 border-main-3 group-hover:border-white-light-1 pixel-box leading-snug transition-none"
           >
             {feature.title}
           </h3>
-          <p class="text-xs text-gray-3 leading-relaxed">
+
+          <p class="text-xs text-gray-3 leading-relaxed flex-1">
             {feature.desc}
           </p>
         </div>
       {/each}
     </div>
   </div>
-</div>
+</section>
+
+<section class="w-full py-16 px-6 bg-main text-white-light-2">
+  <div
+    class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
+  >
+    <div class="lg:col-span-7 flex flex-col gap-6">
+      {#each languageStyle as item, i}
+        <div class="relative flex items-center {item.indentClass}">
+          {#if i > 0}
+            <div
+              class="hidden md:block absolute -left-8 -top-6 w-8 h-[calc(50%+1.5rem)] border-l-2 border-b-2 border-[var(--color-gray-1)] rounded-bl-md pointer-events-none"
+              aria-hidden="true"
+            ></div>
+          {/if}
+
+          <div
+            class="relative w-full max-w-md p-5 border border-main-3 shadow-lg transition-all duration-300 hover:border-color-gray-2"
+            style="background: var(--background-gradient-main-light);"
+          >
+            <div class="flex items-start gap-4">
+              <div
+                class="p-2.5 rounded-lg bg-main border border-main-3 text-[var-light-1 shrink-0"
+              >
+                <item.icon class="w-5 h-5" />
+              </div>
+              <div>
+                <h3 class="text-base font-semibold text-white-light-3">
+                  {item.title}
+                </h3>
+                <p
+                  class="mt-1 text-sm leading-relaxed text-[var(--color-gray-4)]"
+                >
+                  {item.desc}
+                </p>
+              </div>
+            </div>
+
+            {#if i === 0}
+              <div
+                class="hidden md:block absolute -right-10 top-1/2 w-10 h-10 border-t-2 border-r-2 border-gray-1 rounded-tr-md pointer-events-none"
+                aria-hidden="true"
+              ></div>
+            {:else if i === 1}
+              <div
+                class="hidden md:block absolute -right-14 top-1/2 w-14 h-12 border-t-2 border-[var(--color-gray-1)] pointer-events-none"
+                aria-hidden="true"
+              >
+                <span
+                  class="block w-0.5 h-full mx-auto bg-[var(--color-gray-1)]"
+                ></span>
+              </div>
+            {/if}
+          </div>
+        </div>
+      {/each}
+    </div>
+
+    <div class="lg:col-span-5 flex flex-col justify-center lg:pl-8 text-left">
+      <span
+        class="text-xs font-mono uppercase tracking-widest text-[var(--color-gray-3)] mb-2"
+      >
+        Syntax Paradigm
+      </span>
+
+      <h2
+        class="font-pixel-title text-2xl sm:text-4xl md:text-5xl text-white-light-3 leading-snug tracking-wide"
+      >
+        Language <br />
+        <span
+          class="inline-block mt-2 bg-linear-to-r from-gray-2 to-gray-4 bg-clip-text text-transparent drop-shadow-[3px_3px_0_var(--color-main)]"
+        >
+          Style
+        </span>
+      </h2>
+
+      <!-- <p class="mt-4 text-sm md:text-base text-[var(--color-gray-3)] max-w-sm leading-relaxed"> -->
+      <!--   Designed with strict 4-space indentation and clean line breaks so every block mirrors the visual hierarchy of your logic. -->
+      <!-- </p> -->
+    </div>
+  </div>
+</section>
 
 <Footer />

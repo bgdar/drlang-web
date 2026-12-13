@@ -58,9 +58,9 @@
     <Docs />
   {:else if currPage.name == pagesName.StdMethod}
     <StdModule />
-  {:else if currPage.name == pagesName.Install}
-    <Install />
     <!-- ini masih lama  -->
+    <!-- {:else if currPage.name == pagesName.Install} -->
+    <!--   <Install /> -->
     <!-- {:else if currPage.name == pagesName.Tools} -->
     <!--   <Tools /> -->
   {:else if currPage.name == pagesName.BuilindMethod}

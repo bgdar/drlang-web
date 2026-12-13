@@ -1,8 +1,15 @@
-commit #3 update method -> module and add some data 
-- add  : icon di readme 
--add: add data untuk operator Bitwise 
-- update : sekarang standar method di update menjadi standar module , karena sudha include dengan var
-- fix : memperbaiki Gramma ( penulisan ) yang tetap untuk drlang 
-- add : menambha type kolection objeck
-- update : update daftar section untk di navbar sebelah kiri 
-- add : menambha  halaman builin method ( tahap 1 )
+commit #4 menambah beberapa adata baru 
+- add  : menambah data terkait Docs Kolektif baru Objeck ( Kolektif key : value )
+- add : menambah docs data Command  
+- update : mengubah bagian blog 
+- fix : perbaiki cara data di tapilkan di halaman builind , 
+- add : menambah beberapa halaamn blog utama
+      1. Syntax untuk menampilkan bentuk atau kriteria syntax syntax yang ada 
+      2. example , warapping contoh contoh dari folder github , menggunakan open api yg memang di sediakan di github ( api. , raw. ) , untuk menambil example nya  
+      3. Menambhakan Tech Stack Docs blog untuk menampilkan dengan texhnologi apa di bangun
+- update : mengubah  bagaiaman feature di tampilakn di halaamn index  page 
+- add  : menambah language style syngkat di index page
+
+
+
+

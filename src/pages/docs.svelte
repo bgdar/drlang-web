@@ -14,6 +14,7 @@
   import DaftarPages from "../lib/components/daftarPages.svelte";
   import { LoopDocsData } from "../lib/data/docs/section/loop";
   import { ConditionDocsData } from "../lib/data/docs/section/condition";
+  import { CommandDocsData } from "../lib/data/docs/section/comment";
 
   let searchQuery = $state("");
   // Reactive statement: memfilter daftar halaman berdasarkan input pencarian
@@ -28,6 +29,8 @@
   let dataCurrentSection = $derived.by<PartialDocsSelected>(() => {
     if (currentSection === "variabelTipe") {
       return VariableTipeDocsData;
+    } else if (currentSection == "command") {
+      return CommandDocsData;
     } else if (currentSection == "operator") {
       return OperatorDocsData;
     } else if (currentSection === "kolektif") {

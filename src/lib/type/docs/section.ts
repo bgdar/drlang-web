@@ -1,7 +1,13 @@
 import type { DokumentasiCodeItem } from "../codeItem";
 
 export type TipeDocsSectionSelected =
-  "kolektif" | "variabelTipe" | "fungsi" | "condition" | "loop" | "operator";
+  | "kolektif"
+  | "variabelTipe"
+  | "fungsi"
+  | "condition"
+  | "loop"
+  | "operator"
+  | "command";
 
 // ------ Var tipe section -------
 export type TipeVarTipeKey = "int" | "str" | "float";
@@ -12,10 +18,21 @@ export type VariableTipeDokumentasiType = Record<
 
 // -------- Operator ---------
 export type TipeOperatorKey =
-  "aritmatika" | "assignment" | "logika" | "unary" |"bitwise"  | "advancedAssignment";
+  | "aritmatika"
+  | "assignment"
+  | "logika"
+  | "unary"
+  | "bitwise"
+  | "advancedAssignment";
 
 export type OperatorDokumentasiType = Record<
   TipeOperatorKey,
+  DokumentasiCodeItem
+>;
+
+export type TipeCommandKey = "single";
+export type CommandDocumentasiType = Record<
+  TipeCommandKey,
   DokumentasiCodeItem
 >;
 
@@ -48,7 +65,8 @@ export type TipeLoopKey = "for" | "forOnly";
 export type LoopDokumentasiType = Record<TipeLoopKey, DokumentasiCodeItem>;
 
 // abungkan semua tipe dokumentasi di sini
-export type AllDocsMap = VariableTipeDokumentasiType &
+export type AllDocsMap = CommandDocumentasiType &
+  VariableTipeDokumentasiType &
   KolektifDokumentasiType &
   FunctionDokumentasiType &
   OperatorDokumentasiType &
